@@ -67,6 +67,16 @@ window.NOTE_PREVIEWS = {
    "excerpt": [
     "Two new Nagoya Players Junior shows are in the works. <em>Mega Team Attack</em>, for the Elementary Troupe, is a lively fantasy world with the energy of a video game; <em>Sweet Dreams, Eugene</em>, for the Pre-Teen Troupe, is a comedy adventure about imagination, creativity and the power of working together."
    ]
+  },
+  {
+   "id": "how-the-acetones-came-together",
+   "title": "How The Acetones Came Together",
+   "context": "The Acetones · Canberra · c. 1988–89",
+   "url": "/notes/how-the-acetones-came-together/",
+   "excerpt": [
+    "I started digitising some old tapes and came across two recordings of The Acetones playing live.",
+    "The idea for the band came to me while I was housesitting for a friend and listening to a soul music tape. I knew some of the songs, but I hadn’t realised how rocking and fantastic the deep cuts were. I was so enthusiastic about the music that I quickly convinced Mick O’Regan and Andy Lewis to join me. Mick had played with me in The Throwbacks and brought along his brother Bernie, who played drums. Andy was an old friend and a killer bass player who had recently moved back to Canberra from Melbourne."
+   ]
   }
  ],
  "ja": [
@@ -135,6 +145,16 @@ window.NOTE_PREVIEWS = {
    "url": "/notes/two-new-shows-in-the-works/ja/",
    "excerpt": [
     "Nagoya Players Juniorの二つの新作が、いま動き始めています。エレメンタリー・トゥループのための<em>Mega Team Attack</em>は、ビデオゲームのようなエネルギーをもつ、にぎやかなファンタジーの世界。プレティーン・トゥループのための<em>Sweet Dreams, Eugene</em>は、想像力、創造性、そして力を合わせることを描くコメディ・アドベンチャーです。"
+   ]
+  },
+  {
+   "id": "how-the-acetones-came-together",
+   "title": "The Acetonesができるまで",
+   "context": "The Acetones · キャンベラ · 1988〜89年頃",
+   "url": "/notes/how-the-acetones-came-together/ja/",
+   "excerpt": [
+    "昔のテープをデジタル化し始めたところ、The Acetonesのライブ録音が二つ見つかった。",
+    "バンドのアイデアが浮かんだのは、友人の家に留守番で滞在していたとき、ソウル・ミュージックのテープを聴いていたのがきっかけだった。知っている曲もあったけれど、あまり知られていない曲がこんなにロックしていて、かっこいいとは気づいていなかった。その音楽に夢中になり、すぐにMick O’ReganとAndy Lewisを誘った。MickとはThe Throwbacksで一緒に演奏していて、弟のBernieも連れてきてくれた。Bernieはドラムを叩いた。Andyは昔からの友人で、最高のベース奏者だった。メルボルンからキャンベラに戻ってきたばかりだった。"
    ]
   }
  ]

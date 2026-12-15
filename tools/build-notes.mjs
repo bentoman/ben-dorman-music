@@ -65,7 +65,7 @@ const description = (paragraphs, limit, lang) => {
   return clean.replace(/[\s,;:—-]+$/, '') + '…';
 };
 
-// Optional embedded YouTube video: { id, title, caption, linkLabel?, afterParagraph } (afterParagraph is 1-based).
+// Embedded YouTube videos: data.videos is an array; data.video remains supported for existing Notes.
 const videoBlock = (video) => `
         <figure class="note-video">
           <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/${video.id}" title="${escapeAttr(video.title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
@@ -140,7 +140,7 @@ ${hasJa ? `      <a class="language-link" href="${noteUrl(note.slug, other)}" la
         <h1>${data.title}</h1>
       </header>
       <div class="note-body">
-${data.paragraphs.map((paragraph, index) => `        <p>${localiseBody(paragraph, lang)}</p>` + (data.video && data.video.afterParagraph === index + 1 ? videoBlock(data.video) : '')).join('\n')}
+${data.paragraphs.map((paragraph, index) => `        <p>${localiseBody(paragraph, lang)}</p>` + (data.videos || (data.video ? [data.video] : [])).filter(video => video.afterParagraph === index + 1).map(videoBlock).join('')).join('\n')}
       </div>${data.feedbackHtml ? `
       ${data.feedbackHtml}` : ''}${links}
       <p class="note-back note-back-bottom"><a href="${backHref}">${backBottomText}</a></p>
